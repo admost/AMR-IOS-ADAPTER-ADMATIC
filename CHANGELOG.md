@@ -3,6 +3,10 @@
 Changelog for AMRAdapterAdmatic. 
 PrebidMobile [changelog](https://prebid.org/product-suite/prebid-mobile/)
 
+## [3.5.0] - 2026-12-22
+### Updated
+- Official release for PrebidMobile 3.5.0 (Swift Package Manager only; PrebidMobile 3.5.0 is not on CocoaPods)
+
 ## [3.4.1] - 2026-10-26
 ### Updated
 - Official release for PrebidMobile 3.4.1

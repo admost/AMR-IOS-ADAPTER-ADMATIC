@@ -14,7 +14,7 @@ let package = Package(
     ],
     dependencies: [
         .package(url: "https://github.com/admost/AMR-IOS-SDK.git", from: "1.5.25"),
-        .package(url: "https://github.com/prebid/prebid-mobile-ios.git", .exact("3.4.1"))
+        .package(url: "https://github.com/prebid/prebid-mobile-ios.git", .exact("3.5.0"))
     ],
     targets: [
         .target(
@@ -32,8 +32,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "AMRAdapterAdmaticLib",
-            url: "https://github.com/admost/AMR-IOS-ADAPTER-ADMATIC/releases/download/3.4.1/AMRAdapterAdmatic.xcframework.zip",
-            checksum: "71d9ceb5b7b24d7ea2417eaf729024060ccf642688a899c2685cd77355b8fd32"
+            url: "https://github.com/admost/AMR-IOS-ADAPTER-ADMATIC/releases/download/3.5.0/AMRAdapterAdmatic.xcframework.zip",
+            checksum: "b4c50aa56bbf42f708312f4596c00804c5017966c74041e40e751bdf39bfb2e0"
         )
     ]
 )
